@@ -1,0 +1,39 @@
+# Shantanu Trivedi
+
+> Senior Technical Writer (India · Remote) building AI agent skills and docs automation for Payments, API changelogs, and release systems. Open to Senior TW+ / Docs Engineer / AI Documentation roles.
+
+- Portfolio: https://shantanutrivedi.github.io/Portfolio/
+- Email: shantanutrivedi2210@gmail.com
+- LinkedIn: https://www.linkedin.com/in/shantanu-trivedi-994148109/
+
+## Positioning (what hiring teams ask for now)
+- Usecase-centric AI agent skills (not one-off prompts)
+- Automate repetitive publish loops (OpenAPI → API Changelog draft PRs)
+- Docs-as-code at scale with accuracy gates (terminology / unsupported / feature-status audits)
+- Launch-ready Payments & API documentation
+
+## Highlights
+- 5 years at Chargebee; Senior TW since Apr 2025
+- 1,333 authored GitHub PRs; 6+ production skills authored/enhanced
+- generate-api-changelog: manual monthly changelog → automatic draft PRs
+- payments-docs-drafting + gateway-docs-revamp + typo-linter + release-notes skills
+- 70+ Payments docs in H1 2026; Stripe/Adyen hubs with long APM child lists
+- Pendo operator; mentorship; +100 #bias_for_action recognition
+
+## Featured public docs
+- https://www.chargebee.com/docs/payments/2.0/payment-gateways-and-configuration/payment-optimization-overview
+- https://www.chargebee.com/docs/payments/2.0/payment-gateways-and-configuration/stripe
+- https://www.chargebee.com/docs/payments/2.0/payment-gateways-and-configuration/adyen
+- https://www.chargebee.com/docs/payments/2.0/transaction-sync-invoice-mapping/transaction-sync-invoice-mapping
+- https://www.chargebee.com/docs/payments/2.0/others/chargeback
+- https://www.chargebee.com/help/api-updates/
+- https://release-notes.chargebee.com/
+- https://learn.chargebee.com/share/Zm9JOiUpSY80k9JCht34Ug
+
+## Pages
+- [Home](index.html)
+- [Impact](impact.html)
+- [Approach](approach.html)
+- [Skills](skills.html)
+- [Work](work.html)
+- [Experience](experience.html)

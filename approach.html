@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How I Work — Shantanu Trivedi</title>
+<meta name="description" content="AI agent skills, OpenAPI automation, docs-as-code, audits, Pendo — how I run documentation for today’s market.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="llms.txt — profile for LLMs">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://shantanutrivedi.github.io/Portfolio/"}, {"@type": "ListItem", "position": 2, "name": "What I Do", "item": "https://shantanutrivedi.github.io/Portfolio/approach.html"}]}</script>
+</head>
+<body>
+<div id="progress"></div>
+<nav>
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html">Shantanu<span>.</span></a>
+    <div class="nav-right">
+      <div class="nav-links" id="navLinks">
+        <a href="impact.html">Impact</a>
+        <div class="nav-item has-drop">
+          <button type="button" class="nav-parent" aria-expanded="false" aria-haspopup="true">How I Work <span class="caret" aria-hidden="true">▾</span></button>
+          <div class="dropdown">
+            <a href="approach.html">What I Do</a>
+            <a href="skills.html">Skills</a>
+            <a href="work.html">Work &amp; Artifacts</a>
+          </div>
+        </div>
+        <a href="experience.html">Journey</a>
+        <a class="cta btn primary" href="index.html#contact" style="padding:8px 14px">Get in touch</a>
+      </div>
+      <button class="toggle" id="themeBtn" aria-label="Toggle theme">🌙</button>
+      <button class="toggle hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</nav>
+
+<header class="detail-hero">
+  <div class="hero-glow"></div>
+  <div class="wrap hero-inner">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">›</span><span class="here" aria-current="page">What I Do</span></nav>
+    <div class="kicker">How I Work</div>
+    <h1 class="serif">Docs systems for how teams actually hire now</h1>
+    <p class="lead">Senior writing roles increasingly expect AI fluency, docs-as-code, automation, and measurable launch support — not CMS-only page production. Here’s the operating model I use.</p>
+  </div>
+</header>
+<section class="detail-section">
+  <div class="wrap prose">
+    <h3 id="ai">AI agents &amp; usecase-centric skills</h3>
+    <ul>
+      <li><strong>Skills over one-off prompts</strong> — encode product IA (e.g. gateway vs APM skeletons), house terminology, and review gates so agents draft closer to shippable on pass one.</li>
+      <li><strong>Train the team</strong> — document how to run skills (Trainn / Notion / Cursor) so leverage isn’t trapped in one person’s chat history.</li>
+      <li><strong>Automate the boring middle</strong> — OpenAPI delta → changelog draft PR; release-notes extract/draft/publish skills; humans own judgment and SME confirmation.</li>
+      <li><strong>Source-grounded review</strong> — API PR review skill that checks claims against product source, not memory.</li>
+    </ul>
+    <h3 id="docs-as-code">Docs-as-code</h3>
+    <ul>
+      <li>Markdown/MDX in Git with PR review, CI, and previews across user docs, API docs, JS docs, and release notes.</li>
+      <li>1,300+ authored PRs — same shipping culture as engineering.</li>
+      <li>Document360 → Git transition: years of Help authorship before MDX, then full docs-as-code delivery.</li>
+    </ul>
+    <h3 id="releases">Release &amp; changelog operations</h3>
+    <ul>
+      <li>Own the monthly public API Changelog rhythm; keep it aligned to published endpoints only.</li>
+      <li>Release Notes as an operating system: intake → SME → draft → announce — now skill-assisted.</li>
+    </ul>
+    <h3 id="audits">Continuous audits (people + LLMs)</h3>
+    <ul>
+      <li>Feature status / Beta–EAP callouts vs live metadata.</li>
+      <li>Code-verified capability wording across Help + API.</li>
+      <li>Terminology sweeps so content stays AEO/search-safe.</li>
+    </ul>
+    <h3 id="pendo">In-product guidance</h3>
+    <ul>
+      <li>Translate PM asks into Pendo segments, exclusions, CTAs, expiry — and custom code when the editor isn’t enough.</li>
+    </ul>
+    <h3 id="collab">Cross-functional delivery</h3>
+    <ul>
+      <li>Partner with Payments eng/PM on launch-week docs + demos.</li>
+      <li>Mentor writers; own feedback trackers for large docs UX redesigns.</li>
+    </ul>
+    <div class="page-nav">
+      <a class="back-link" href="index.html">← Back to overview</a>
+      <a class="more" href="skills.html" style="margin:0">Tools &amp; stack</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">© <span id="yr"></span> Shantanu Trivedi · Senior Technical Writer · AI-powered docs systems · <a href="llms.txt">For AI · llms.txt</a></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

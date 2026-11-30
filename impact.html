@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impact — Shantanu Trivedi</title>
+<meta name="description" content="AI agent skills, API changelog automation, Payments docs scale, Pendo, and audits — Problem → Built → ROI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="alternate" type="text/markdown" href="llms.txt" title="llms.txt — profile for LLMs">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://shantanutrivedi.github.io/Portfolio/"}, {"@type": "ListItem", "position": 2, "name": "Impact", "item": "https://shantanutrivedi.github.io/Portfolio/impact.html"}]}</script>
+</head>
+<body>
+<div id="progress"></div>
+<nav>
+  <div class="wrap nav-inner">
+    <a class="brand" href="index.html">Shantanu<span>.</span></a>
+    <div class="nav-right">
+      <div class="nav-links" id="navLinks">
+        <a href="impact.html">Impact</a>
+        <div class="nav-item has-drop">
+          <button type="button" class="nav-parent" aria-expanded="false" aria-haspopup="true">How I Work <span class="caret" aria-hidden="true">▾</span></button>
+          <div class="dropdown">
+            <a href="approach.html">What I Do</a>
+            <a href="skills.html">Skills</a>
+            <a href="work.html">Work &amp; Artifacts</a>
+          </div>
+        </div>
+        <a href="experience.html">Journey</a>
+        <a class="cta btn primary" href="index.html#contact" style="padding:8px 14px">Get in touch</a>
+      </div>
+      <button class="toggle" id="themeBtn" aria-label="Toggle theme">🌙</button>
+      <button class="toggle hamburger" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</nav>
+
+<header class="detail-hero">
+  <div class="hero-glow"></div>
+  <div class="wrap hero-inner">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">›</span><span class="here" aria-current="page">Impact</span></nav>
+    <div class="kicker">Impact Highlights</div>
+    <h1 class="serif">What I build for the AI-era docs stack</h1>
+    <p class="lead">The market wants writers who ship systems: agents that encode product judgment, automations that turn OpenAPI diffs into PRs, and accurate public docs under launch pressure. Here’s how that showed up at Chargebee.</p>
+  </div>
+</header>
+
+<section class="detail-section">
+  <div class="wrap" style="max-width:900px">
+
+    <div class="detail-block reveal" id="ai">
+      <span class="tag">AI agents · Usecase skills</span>
+      <h3>Encode judgment into agents — don’t just “prompt harder”</h3>
+      <p class="kv"><b>Problem:</b> Generic drafting agents ignore gateway/APM IA, Chargebee terminology, and publish gates. Teams either babysit every draft or ship plausible-but-wrong content.</p>
+      <p class="kv"><b>Built:</b> Usecase-centric Cursor skills — <code>payments-docs-drafting</code> and <code>gateway-docs-revamp</code> with shared gateway/APM structure files; mandatory Typo Linter + terminology reference in the docs agent; release-notes skills consolidated into the release-notes repo; API PR review skill grounded in product source. Plus a Trainn how-to so others can run the PRD skill in Claude/Cursor/Notion AI.</p>
+      <p class="kv roi"><b>ROI:</b> Manager <span>+100 #bias_for_action</span> — “streamlining payments skill for user docs drafting… working like a boss with Pendo requests and training team members.” Skills became shared team leverage, not a personal shortcut.</p>
+      <p class="proof"><b>Proof</b> <a href="https://learn.chargebee.com/share/Zm9JOiUpSY80k9JCht34Ug" target="_blank" rel="noopener">PRD skill Trainn walkthrough</a> · see <a href="approach.html#ai">How I Work → AI</a></p>
+    </div>
+
+    <div class="detail-block reveal" id="changelog">
+      <span class="tag">Automation · OpenAPI</span>
+      <h3>API Changelog: from manual grind to automatic draft PRs</h3>
+      <p class="kv"><b>Problem:</b> For years the monthly API Changelog was high-stakes manual work — easy to miss enums, link unpublished endpoints, or burn a day reconciling specs.</p>
+      <p class="kv"><b>Built:</b> After owning the public changelog since 2022, I authored <code>generate-api-changelog</code>: OpenAPI monthly delta, published-docs slug resolution, clubbing rules, “items without docs” quarantine, and a GitHub Action that opens a draft PR. Same mindset for Release Notes skills (draft → extract tickets → publish → preview) on the MDX What’s New site.</p>
+      <p class="kv roi"><b>ROI:</b> The operating rhythm stayed monthly and public — but the <span>first draft is agent-produced from the source of truth</span>, so humans review accuracy instead of re-deriving diffs by hand.</p>
+      <p class="proof"><b>Proof</b> <a href="https://www.chargebee.com/help/api-updates/" target="_blank" rel="noopener">Live API Changelog</a> · <a href="https://release-notes.chargebee.com/" target="_blank" rel="noopener">Release Notes</a></p>
+    </div>
+
+    <div class="detail-block reveal" id="payments">
+      <span class="tag">Payments · Public docs</span>
+      <h3>Payments documentation that keeps pace with the catalog</h3>
+      <p class="kv"><b>Problem:</b> Stripe/Adyen/Mollie/dLocal-class catalogs add APMs constantly. Launch enablement needs accurate hubs + child pages the same week engineering ships.</p>
+      <p class="kv"><b>Built:</b> Lead ownership of Payments Help — Payment Optimization Engine, Stripe hub (~30 related pages), Adyen hub (~30+ APM pages), Mollie, dLocal, Razorpay, chargebacks, transaction sync / invoice mapping, wallets, retry &amp; lifecycle docs. Pair docs with Trainn demos on Payments biweekly launches.</p>
+      <p class="kv roi"><b>ROI:</b> <span>70+ Payments docs in H1 2026</span>; product partners credited multi-doc publishes under tight deadlines; skills encode the same IA for the next writer.</p>
+      <p class="proof"><b>Proof</b>
+        <a href="https://www.chargebee.com/docs/payments/2.0/payment-gateways-and-configuration/payment-optimization-overview" target="_blank" rel="noopener">Payment Optimization</a> ·
+        <a href="https://www.chargebee.com/docs/payments/2.0/payment-gateways-and-configuration/stripe" target="_blank" rel="noopener">Stripe hub</a> ·
+        <a href="https://www.chargebee.com/docs/payments/2.0/payment-gateways-and-configuration/adyen" target="_blank" rel="noopener">Adyen hub</a> ·
+        <a href="https://www.chargebee.com/docs/payments/2.0/others/chargeback" target="_blank" rel="noopener">Chargebacks</a>
+      </p>
+    </div>
+
+    <div class="detail-block reveal" id="audits">
+      <span class="tag">Quality · AEO-ready</span>
+      <h3>Accuracy audits for people and AI answers</h3>
+      <p class="kv"><b>Problem:</b> Stale Beta/EAP callouts and “unsupported” wording poison both support answers and LLM retrieval.</p>
+      <p class="kv"><b>Built:</b> Feature-ID / Beta–EAP audits vs live metadata; code-verified Payments unsupported wording across Help + API; Typo Linter sweeps across Billing, Retention, CPQ, KB; led Payments lane of company-wide unsupported-tags remediation.</p>
+      <p class="kv roi"><b>ROI:</b> Publish-quality gates catch brand/domain hard-fails before merge — the same discipline industry roles now call “AI-ready” or AEO content.</p>
+    </div>
+
+    <div class="detail-block reveal" id="pendo">
+      <span class="tag">Pendo · Adoption</span>
+      <h3>In-product guides with surgical targeting</h3>
+      <p class="kv"><b>Problem:</b> Product needs banners that hit the right admins once — docs hubs alone don’t move in-app behavior.</p>
+      <p class="kv"><b>Built:</b> Primary operator for Growth EAP, UBB Theme 7, MCP relaunch banners, Emergency Contact visitor/site scenarios, Copilot EAP lifecycle, Receivables banners. Invented collapsible guides via custom CSS/JS when Pendo had no minimize control.</p>
+      <p class="kv roi"><b>ROI:</b> Called out alongside the Payments skill for owning Pendo requests and training teammates — adoption work as part of the docs system, not a side quest.</p>
+    </div>
+
+    <div class="detail-block reveal" id="receivables">
+      <span class="tag">Breadth</span>
+      <h3>Receivables, JS docs, API reference</h3>
+      <p class="kv">Receivables (Canned Automations, Custom CTAs, Auto FPOC/SPOC, Account Hierarchy, multi-language statements). JS docs (Embedded Checkout, 3DS Helper, Payment Components, Klarna / Direct Debit). API docs (tokens, gateway payment method tokens, webhooks, Asynchronous API labeling). Promotion to Senior TW cited Payments &amp; Receivables depth; peers cited mentorship.</p>
+      <p class="proof"><b>Proof</b> <a href="https://apidocs.chargebee.com/" target="_blank" rel="noopener">API docs</a> · <a href="https://js.chargebee.com/v2/docs/" target="_blank" rel="noopener">JS docs</a></p>
+    </div>
+
+    <div class="detail-block reveal" id="scale">
+      <span class="tag">Scale</span>
+      <h3>Delivery volume in git</h3>
+      <p class="kv"><b>1,333</b> authored PRs · <b>540+</b> reviews · <b>2,400+</b> local commits mined · <b>285</b> unique Jira keys · <b>1,900+</b> unique files touched in the MDX user-docs repo (excl. bulk mechanical commits).</p>
+    </div>
+
+    <div class="page-nav">
+      <a class="back-link" href="index.html">← Back to overview</a>
+      <a class="more" href="work.html" style="margin:0">Browse live artifacts</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">© <span id="yr"></span> Shantanu Trivedi · Senior Technical Writer · AI-powered docs systems · <a href="llms.txt">For AI · llms.txt</a></div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
