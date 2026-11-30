@@ -16,12 +16,23 @@ Or open `index.html` directly in a browser.
 
 ## Publish on GitHub Pages
 
-1. Create a public repo named `Portfolio` (or enable Pages on this folder).
-2. Push these files to the `main` branch (root or `/docs`).
-3. In repo **Settings → Pages**, set source to `main` / root.
-4. Site will be at `https://<your-github-username>.github.io/Portfolio/`.
+Target URL: **https://shantanutrivedi.github.io/Portfolio/**
 
-Update the breadcrumb / Schema.org URLs in the HTML if your username differs from the placeholders.
+Your Chargebee GitHub EMU accounts cannot create personal repos. From a machine logged into **personal** `shantanutrivedi`:
+
+```bash
+cd /Users/shantanutrivedi/work/shantanu-portfolio
+gh auth login   # choose personal shantanutrivedi
+gh repo create shantanutrivedi/Portfolio --public --source=. --remote=origin --push
+# Settings → Pages → Deploy from branch: main / root
+```
+
+Or create the empty public `Portfolio` repo on github.com, then:
+
+```bash
+git remote add origin git@github.com:shantanutrivedi/Portfolio.git
+git push -u origin main
+```
 
 ## What’s intentionally excluded
 
