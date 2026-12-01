@@ -16,21 +16,21 @@ Or open `index.html` directly in a browser.
 
 ## Publish on GitHub Pages
 
-Target URL: **https://shantanutrivedi.github.io/Portfolio/**
+Target URL: **https://shantanutrivedi2210.github.io/Portfolio/**
 
-Your Chargebee GitHub EMU accounts cannot create personal repos. From a machine logged into **personal** `shantanutrivedi`:
+Your Chargebee GitHub EMU accounts cannot create personal repos. From a machine logged into **personal** `shantanutrivedi2210`:
 
 ```bash
 cd /Users/shantanutrivedi/work/shantanu-portfolio
-gh auth login   # choose personal shantanutrivedi
-gh repo create shantanutrivedi/Portfolio --public --source=. --remote=origin --push
+gh auth login   # choose personal shantanutrivedi2210
+gh repo create shantanutrivedi2210/Portfolio --public --source=. --remote=origin --push
 # Settings → Pages → Deploy from branch: main / root
 ```
 
 Or create the empty public `Portfolio` repo on github.com, then:
 
 ```bash
-git remote add origin git@github.com:shantanutrivedi/Portfolio.git
+git remote add origin git@github.com:shantanutrivedi2210/Portfolio.git
 git push -u origin main
 ```
 
